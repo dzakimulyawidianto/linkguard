@@ -16,6 +16,6 @@
 
 ## Author
 **Dzaki Mulya Widianto**
-- Portfolio: [portofolio-dzaki-2026.vercel.app](https://portofolio-dzaki-2026.vercel.app)
+- Portfolio: [portofolio-dzaki-2026.vercel.app](https://dzaki-portofolio.vercel.app)
 - GitHub: [@dzakimulyawidianto](https://github.com/dzakimulyawidianto)
 - LinkedIn: [dzakimulyawidianto](https://www.linkedin.com/in/dzakimulyawidianto)
